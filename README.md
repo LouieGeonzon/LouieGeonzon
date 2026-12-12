@@ -1,5 +1,5 @@
 # Hi, I'm Louie 👋
-
+![hero.gif](assets/hero.gif)
 Beginner web developer learning HTML, CSS and JavaScript, one project at a time.
 
 - 🔭 **Currently building:** [GAN Cubes](https://louiegeonzon.github.io/gan-cubes/), a 3D showcase site for Rubik's cubes
