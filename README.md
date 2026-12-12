@@ -4,6 +4,14 @@
 
 ###
 
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Louhwei/Louhwei/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Louhwei/Louhwei/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Louhwei/Louhwei/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+</picture>
+
+###
+
 <h3 data-importer="text" align="left">- What's up?</h3>
 
 ###
@@ -78,6 +86,8 @@
 </div>
 
 ###
+
+<br clear="both">
 
 <img data-importer="snake" src="https://raw.githubusercontent.com/Louhwei/Louhwei/snake-output/snake.svg" alt="Snake animation" />
 
