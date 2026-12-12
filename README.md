@@ -1,11 +1,10 @@
-<img width="1200" height="540" alt="Louie" src="https://github.com/user-attachments/assets/3a8b066d-128d-48e1-bfe4-d447212c25b2" />
-# Hi, I'm Louie 👋
+<img width="1200" height="540" alt="hero" src="https://github.com/user-attachments/assets/3a8b066d-128d-48e1-bfe4-d447212c25b2" />
+Hi, I'm Louie 👋
 Beginner web developer learning HTML, CSS and JavaScript, one project at a time.
 
 - 🔭 **Currently building:** [GAN Cubes](https://louiegeonzon.github.io/gan-cubes/), a 3D showcase site for Rubik's cubes
 - 🌱 **Currently learning:** JavaScript and Three.js
-- 🧩 **Other projects:** Snake Game, [your other projects]
-- 📫 **Reach me:** [your email]
+- 📫 **Reach me:** [louiejeegeonzon37@gmail.com]
 
 ## Tech I use
 
